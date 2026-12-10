@@ -80,12 +80,8 @@ Moving users between an on-premises deployment and the cloud is supported only w
 For lifecycle and installation information, see [Skype for Business Subscription Edition](https://learn.microsoft.com/lifecycle/products/skype-for-business-subscription-edition).
 
 > [!IMPORTANT]
-> Microsoft Teams PowerShell module versions **later than 7.2** introduced a regression
-> that causes `Move-CsUser` to fail. To continue moving users with these module versions,
-> update **Skype for Business Server 2019 / Subscription Edition** to build
-> **7.0.2046.849** (KB5090660) or later.
->
-> For details, see [Move-CsUser fails in latest Microsoft Teams module (7.3.0)](https://support.microsoft.com/en-us/topic/move-csuser-fails-in-latest-microsoft-teams-module-7-3-0-561c2b08-4cec-4d7d-ae5b-ac0381524eff).
+> Microsoft Teams PowerShell module versions **later than 7.2** introduced a regression that causes `Move-CsUser` to fail. To continue moving users with these module versions, update **Skype for Business Server 2019 / Subscription Edition** to build **7.0.2046.849** (KB5090660) or later.
+> For more information, see [Move-CsUser fails in latest Microsoft Teams module (7.3.0)](https://support.microsoft.com/en-us/topic/move-csuser-fails-in-latest-microsoft-teams-module-7-3-0-561c2b08-4cec-4d7d-ae5b-ac0381524eff).
 
 ## EXAMPLES
 
